@@ -1,0 +1,47 @@
+/* Custom hiệu ứng cho Navbar GreenEarth */
+
+.navbar-glass {
+  backdrop-filter: blur(8px); /* Tạo hiệu ứng kính mờ khi cuộn */
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* Hiệu ứng gạch chân khi hover vào menu giống Greenpeace */
+.nav-link-effect {
+  position: relative;
+  padding-bottom: 4px;
+}
+
+.nav-link-effect::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #22c55e; /* green-500 */
+  transition: width 0.3s ease-in-out;
+}
+
+.nav-link-effect:hover::after {
+  width: 100%;
+}
+
+/* Animation cho Logo khi thu nhỏ */
+.logo-transition {
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Nút Donate hiệu ứng bóng đổ đặc biệt */
+.btn-donate-shadow {
+  box-shadow: 0 4px 14px 0 rgba(34, 197, 94, 0.39);
+}
+
+.btn-donate-shadow:hover {
+  box-shadow: 0 6px 20px rgba(34, 197, 94, 0.23);
+}
+
+/* Đảm bảo Text không bị vỡ khi co giãn */
+.smooth-text {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
